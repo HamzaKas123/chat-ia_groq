@@ -1,0 +1,33 @@
+# Dépendances
+node_modules/
+.pnp/
+.pnp.js
+
+# Environnement
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+dist-ssr/
+build/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cache
+.cache/
+.parcel-cache/
